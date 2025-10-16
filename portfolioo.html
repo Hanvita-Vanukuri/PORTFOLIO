@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | VANUKURI HANVITA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+    body{background:#f9fafb;color:#1e293b;scroll-behavior:smooth;line-height:1.6;}
+
+    /* ===== Header ===== */
+    header{
+      background:#0f172a;
+      color:#fff;
+      padding:16px 70px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:fixed;
+      width:100%;
+      top:0;
+      z-index:100;
+      box-shadow:0 2px 6px rgba(0,0,0,0.15);
+    }
+    header h1{
+      font-size:22px;
+      font-weight:600;
+      letter-spacing:1px;
+    }
+    nav a{
+      color:#e2e8f0;
+      text-decoration:none;
+      margin:0 14px;
+      font-weight:400;
+      font-size:15px;
+      transition:color 0.3s;
+    }
+    nav a:hover{color:#38bdf8;}
+
+    /* ===== Sections ===== */
+    section{
+      padding:110px 70px;
+      max-width:1100px;
+      margin:auto;
+    }
+
+    /* ===== Hero Section ===== */
+    .home{
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      height:90vh;
+      background:linear-gradient(135deg,#f8fafc,#e2e8f0);
+      border-radius:10px;
+      margin-top:80px;
+      box-shadow:0 2px 10px rgba(0,0,0,0.05);
+    }
+    .home h2{
+      font-size:38px;
+      color:#0f172a;
+      font-weight:600;
+      margin-bottom:10px;
+    }
+    .home span{color:#0284c7;}
+    .home p{
+      max-width:700px;
+      font-size:17px;
+      color:#334155;
+      margin-bottom:25px;
+    }
+    .btn{
+      background:#0284c7;
+      color:#fff;
+      padding:12px 30px;
+      border:none;
+      border-radius:6px;
+      font-weight:500;
+      cursor:pointer;
+      letter-spacing:0.5px;
+      transition:background 0.3s;
+    }
+    .btn:hover{background:#0369a1;}
+
+    /* ===== Section Titles ===== */
+    h2.section-title{
+      color:#0f172a;
+      font-size:22px;
+      text-transform:uppercase;
+      letter-spacing:1px;
+      border-left:4px solid #0284c7;
+      padding-left:12px;
+      margin-bottom:25px;
+    }
+
+    /* ===== Skills ===== */
+    .skill{margin:18px 0;}
+    .skill h3{font-weight:500;margin-bottom:5px;color:#0f172a;font-size:16px;}
+    .bar{
+      background:#e2e8f0;
+      border-radius:10px;
+      overflow:hidden;
+      height:8px;
+    }
+    .bar span{
+      display:block;
+      height:8px;
+      background:#0284c7;
+      width:0%;
+      border-radius:10px;
+      transition:width 1.5s ease;
+    }
+
+    /* ===== Education & Certificates ===== */
+    .card{
+      background:#fff;
+      border:1px solid #e2e8f0;
+      border-radius:8px;
+      padding:20px 25px;
+      margin:15px 0;
+      transition:box-shadow 0.3s;
+    }
+    .card:hover{
+      box-shadow:0 2px 12px rgba(0,0,0,0.06);
+    }
+    .card ul{list-style:none;padding:0;}
+    .card li{padding:6px 0;color:#334155;}
+    strong{color:#0f172a;}
+
+    /* ===== Projects ===== */
+    .project-card{
+      background:#fff;
+      border:1px solid #e2e8f0;
+      border-radius:8px;
+      padding:20px 25px;
+      margin:15px 0;
+      transition:box-shadow 0.3s;
+    }
+    .project-card:hover{
+      box-shadow:0 2px 12px rgba(0,0,0,0.06);
+    }
+    .project-card h3{
+      color:#0f172a;
+      margin-bottom:8px;
+      font-size:17px;
+      font-weight:500;
+    }
+    .project-card p{color:#334155;font-size:15px;}
+
+    /* ===== Contact ===== */
+    .contact p{margin:10px 0;color:#334155;}
+    .contact a{
+      color:#0284c7;
+      text-decoration:none;
+      font-weight:500;
+    }
+    .contact a:hover{text-decoration:underline;}
+
+    /* ===== Footer ===== */
+    footer{
+      text-align:center;
+      padding:20px;
+      background:#0f172a;
+      color:#e2e8f0;
+      font-size:14px;
+      letter-spacing:0.5px;
+      margin-top:40px;
+    }
+
+    /* ===== Responsive ===== */
+    @media(max-width:768px){
+      header{flex-direction:column;align-items:flex-start;padding:14px 30px;}
+      nav a{display:block;margin:8px 0;}
+      section{padding:80px 25px;}
+      .home h2{font-size:28px;}
+      .home p{font-size:15px;}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>VANUKURI HANVITA</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="home" id="home">
+    <h2>Hello, I'm <span>Hanvita Vanukuri</span></h2>
+    <p>I’m a Computer Science undergraduate and aspiring Web Developer focused on building efficient, user-centric, and visually appealing web applications.  
+    I aim to apply modern technologies to solve real-world problems and deliver professional-quality results.</p>
+    <button class="btn" onclick="window.location='#contact'">Contact Me</button>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skill">
+      <h3>HTML & CSS</h3>
+      <div class="bar"><span style="width:95%;"></span></div>
+    </div>
+    <div class="skill">
+      <h3>JavaScript</h3>
+      <div class="bar"><span style="width:85%;"></span></div>
+    </div>
+    <div class="skill">
+      <h3>Python</h3>
+      <div class="bar"><span style="width:80%;"></span></div>
+    </div>
+    <div class="skill">
+      <h3>Android Development (Java)</h3>
+      <div class="bar"><span style="width:75%;"></span></div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="card">
+      <ul>
+        <li><strong>B.Tech – Computer Science</strong>, R.V.R & J.C College of Engineering (2023–2027)</li>
+        <li>Current CGPA: <strong>9.7 / 10</strong></li>
+      </ul>
+    </div>
+
+    <h2 class="section-title" style="margin-top:40px;">Certifications</h2>
+    <div class="card">
+      <ul>
+        <li>Web Development – Udemy</li>
+        <li>Python for Data Science – NPTEL</li>
+        <li>Android App Development – Internshala</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="project-card">
+      <h3>Recipe Sharing Website</h3>
+      <p>Developed an interactive recipe-sharing platform with dark mode, search functionality, and responsive design using HTML, CSS, and JavaScript.</p>
+    </div>
+    <div class="project-card">
+      <h3>Task Management Android App</h3>
+      <p>Built a productivity app featuring task scheduling, reminders, and Text-to-Speech notifications using Java and Android Studio.</p>
+    </div>
+    <div class="project-card">
+      <h3>Event Registration Portal</h3>
+      <p>Created a real-time event registration system with form validation and automatic email confirmation, improving the user registration process.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Contact</h2>
+    <div class="contact">
+      <p><strong>Email:</strong> <a href="mailto:hanvitavanukuri18@gmail.com">hanvitavanukuri18@gmail.com</a></p>
+      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/hanvita-vanukuri-84a74728a" target="_blank">linkedin.com/in/hanvita-vanukuri</a></p>
+      <p><strong>GitHub:</strong> <a href="https://github.com/Hanvita-Vanukuri" target="_blank">github.com/Hanvita-Vanukuri</a></p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 VANUKURI HANVITA | All Rights Reserved
+  </footer>
+
+  <script>
+    // Animate skill bars
+    const bars = document.querySelectorAll('.bar span');
+    window.addEventListener('scroll', () => {
+      bars.forEach(span => {
+        const rect = span.getBoundingClientRect().top;
+        if(rect < window.innerHeight - 100){
+          span.style.width = span.getAttribute('style').split(':')[1];
+        }
+      });
+    });
+  </script>
+</body>
+</html>
